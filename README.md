@@ -25,4 +25,4 @@ Python · SQL · Java · Git
 
 ## Connect
 
-linkedin.com/in/baumgartnertimo
+[LinkedIn](https://www.linkedin.com/in/baumgartnertimo/)
