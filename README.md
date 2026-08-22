@@ -14,11 +14,11 @@ My work and studies focus on the intersection of:
 ## Selected work
 
 **Regime-dependent diversification**  
-[Regime-Dependent Diversification](https://github.com/01baumgartner41-ux/regime-dependent-diversification)
+[Regime-Dependent Diversification](https://github.com/01baumgartner41-ux/regime-dependent-diversification)  
 University research project examining how correlations and diversification change between calm and stressed financial markets. The analysis uses Python, regime classification, bootstrap inference, principal component analysis, and volatility-adjusted correlations.
 
 **Object-oriented game development**  
-[Valley Day](https://github.com/01baumgartner41-ux/valley-day)
+[Valley Day](https://github.com/01baumgartner41-ux/valley-day)  
 Java coursework project applying object-oriented programming concepts.
 
 ## Technologies
